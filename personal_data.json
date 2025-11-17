@@ -1,0 +1,14 @@
+{
+    "name": "Sandeep Chevala",
+    "age": 22,
+    "profession": "Software Developer",
+    "adhar":123445676789,
+    "skills": ["Python", "Machine Learning", "Django", "React"],
+    "education": {
+      "degree": "B.Tech in Computer Science",
+      "college": "XYZ University",
+      "year": 2025
+    },
+    "hobbies": ["Reading", "Gaming", "Cycling","Learning"]
+  }
+  

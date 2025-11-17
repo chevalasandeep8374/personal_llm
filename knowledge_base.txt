@@ -1,0 +1,13 @@
+name: Sandeep Chevala
+age: 22
+profession: Software Developer
+skills: Python
+skills: Machine Learning
+skills: Django
+skills: React
+degree: B.Tech in Computer Science
+college: XYZ University
+year: 2025
+hobbies: Reading
+hobbies: Gaming
+hobbies: Cycling
